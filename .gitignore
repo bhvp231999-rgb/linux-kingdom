@@ -1,0 +1,14 @@
+# Compiled executables and build output
+/build/
+/kingdom
+
+# Object files
+*.o
+
+# Temporary files
+*.tmp
+*.swp
+
+# Debugging output
+core
+core.*
